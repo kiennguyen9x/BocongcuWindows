@@ -1,0 +1,12 @@
+# Chỉ giữ trên máy, không đưa lên GitHub
+# Các bản cũ
+Final/
+dist/ban-cu*/
+# File tạo ra khi đóng gói
+build/obj/
+
+.claude/
+.env
+*.log
+Thumbs.db
+.DS_Store
